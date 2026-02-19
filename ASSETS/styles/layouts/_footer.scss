@@ -1,0 +1,82 @@
+footer{
+    background: $grid2;
+    min-height: 640px;
+    width: 85%;
+    margin: 0 auto 70px;
+    display: grid;
+    grid-template-columns: 50% 50%;
+
+     @media  screen and (max-width:700px){
+        display: grid;
+        grid-template-columns: 1fr;
+        align-items: center;
+     }
+
+
+
+    form{
+        display: grid;
+        gap: 18px;
+        padding: 60px 50px;
+        grid-template-rows: 18px 45px 18px 45px 18px 200px 1fr;
+
+        label{
+        display: flex;
+        align-items: flex-end;
+        font-size: 0.7rem;
+        @include title;
+        color: $grid3;
+
+         @media  screen and (max-width:700px){
+            display: flex;
+            align-items: center;
+            text-align: center;
+         }
+    }
+     input[type="text"], textarea {
+        background: none;
+        border: 1px solid $grid1;
+        border-radius: 4px;
+        resize: none;
+     }
+
+     .btn{
+        display: flex;
+        align-items: flex-end;
+        color: $grid3;
+        border: 1px solid $grid3;
+     }
+    }
+    .info-conctat{
+        border-left: 1px solid $grid1;
+        display: grid;
+        grid-template-rows: repeat(3, 1fr);
+
+        div{
+            border-bottom: 1px solid $grid1;
+            display: grid;
+            grid-template-columns: 30% 70%;
+            align-items: center;
+
+             @media  screen and (max-width:900px){
+                grid-template-columns: 45% 55%;
+             }
+
+            h3{
+                @include title;
+                font-size: 0.7rem;
+                padding-left: 40px;
+                text-align: left;
+                color: $grid3;
+            }
+            p{
+                font-size: 0.8rem;
+                line-height: 26px;
+                text-align: left;
+                color: grey;
+
+            }
+        }
+    } 
+}
+
